@@ -66,6 +66,10 @@ El script imprime de forma auditable:
 4. TCO anual de 5 configuraciones *on-premise* (amortización a 3 y 4 años, con stack 100 % abierto o con licencias opcionales).
 5. Puntos de equilibrio en número de desarrolladores agénticos.
 
+> ℹ️ **Nota**
+>
+> **Vigencia («foto fija») y cómo actualizar este estudio:** este informe refleja el estado del ecosistema a fecha de corte **17 de diciembre de 2026** (modelos, tarifas, benchmarks y normativa). Como el sector evoluciona con rapidez, puedes actualizar fácilmente el análisis en el futuro ajustando en [`calculos/modelo_tco_15_devs.py`](calculos/modelo_tco_15_devs.py) el tipo de cambio (`FX_USD_TO_EUR`), el tamaño del equipo (`NUM_DEVS`), las tarifas API (`TARIFFS`) o los costes *on-premise* (`ONPREM_CONFIGS`), y revisando los cuatro dossieres de [`investigacion/`](investigacion/) para incorporar nuevos modelos, precios de hardware o cambios regulatorios.
+
 ---
 
 ## 🔍 Cómo se ha hecho esta investigación
